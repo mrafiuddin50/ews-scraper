@@ -1,132 +1,142 @@
 {
-  "scraped_at_utc": "2026-11-29T16:58:49Z",
+  "scraped_at_utc": "2026-11-30T21:29:40Z",
   "source_url": "https://ews.tropmet.res.in/index.php",
-  "sa_date": "2026-11-29",
-  "date_label": "Sun, 29 Nov",
+  "sa_date": "2026-11-30",
+  "date_label": "Mon, 30 Nov",
   "sources": [
     {
       "source": "Delhi Transport",
-      "pct": 19.28,
+      "pct": 24.65,
       "local": true
     },
     {
       "source": "Gautam Buddha Nagar",
-      "pct": 12.82,
+      "pct": 10.2,
       "local": false
     },
     {
       "source": "Ghaziabad",
-      "pct": 10.73,
-      "local": false
-    },
-    {
-      "source": "Bulandshahr",
-      "pct": 10.66,
+      "pct": 8.09,
       "local": false
     },
     {
       "source": "Others",
-      "pct": 9.79,
+      "pct": 7.74,
       "local": false
     },
     {
       "source": "Delhi Residential",
-      "pct": 5.0,
+      "pct": 6.19,
       "local": true
-    },
-    {
-      "source": "Faridabad",
-      "pct": 4.54,
-      "local": false
     },
     {
       "source": "Delhi & peripheral Industries",
-      "pct": 4.52,
+      "pct": 5.41,
       "local": true
     },
     {
-      "source": "Gurgaon",
-      "pct": 3.02,
+      "source": "Bulandshahr",
+      "pct": 5.25,
       "local": false
     },
     {
-      "source": "Meerut",
-      "pct": 2.77,
+      "source": "Gurgaon",
+      "pct": 4.71,
+      "local": false
+    },
+    {
+      "source": "Jhajjar",
+      "pct": 4.26,
+      "local": false
+    },
+    {
+      "source": "Faridabad",
+      "pct": 4.2,
       "local": false
     },
     {
       "source": "Delhi Construction",
-      "pct": 2.6,
+      "pct": 3.35,
       "local": true
     },
     {
       "source": "Delhi Energy",
-      "pct": 2.31,
-      "local": true
-    },
-    {
-      "source": "Muzaffarnagar",
-      "pct": 2.24,
-      "local": false
-    },
-    {
-      "source": "Delhi Waste burning",
-      "pct": 1.81,
-      "local": true
-    },
-    {
-      "source": "Delhi Road Dust",
-      "pct": 1.43,
+      "pct": 2.53,
       "local": true
     },
     {
       "source": "Bagpat",
-      "pct": 1.38,
+      "pct": 2.38,
       "local": false
     },
     {
-      "source": "Delhi Other Sectors",
-      "pct": 1.34,
+      "source": "Delhi Waste burning",
+      "pct": 2.24,
       "local": true
     },
     {
-      "source": "Jhajjar",
-      "pct": 0.9,
-      "local": false
-    },
-    {
       "source": "Sonipat",
-      "pct": 0.72,
+      "pct": 1.9,
       "local": false
     },
     {
-      "source": "Panipat",
-      "pct": 0.71,
+      "source": "Delhi Road Dust",
+      "pct": 1.77,
+      "local": true
+    },
+    {
+      "source": "Delhi Other Sectors",
+      "pct": 1.69,
+      "local": true
+    },
+    {
+      "source": "Meerut",
+      "pct": 0.88,
+      "local": false
+    },
+    {
+      "source": "Muzaffarnagar",
+      "pct": 0.81,
       "local": false
     },
     {
       "source": "Stubble Burning",
-      "pct": 0.58,
-      "local": false
-    },
-    {
-      "source": "Karnal",
-      "pct": 0.51,
+      "pct": 0.6,
       "local": false
     },
     {
       "source": "Rohtak",
-      "pct": 0.16,
+      "pct": 0.5,
       "local": false
     },
     {
-      "source": "Jind",
-      "pct": 0.1,
+      "source": "Panipat",
+      "pct": 0.23,
+      "local": false
+    },
+    {
+      "source": "Karnal",
+      "pct": 0.2,
+      "local": false
+    },
+    {
+      "source": "Rewari",
+      "pct": 0.09,
       "local": false
     },
     {
       "source": "Bhiwani",
-      "pct": 0.09,
+      "pct": 0.05,
+      "local": false
+    },
+    {
+      "source": "Jind",
+      "pct": 0.04,
+      "local": false
+    },
+    {
+      "source": "Alwar",
+      "pct": 0.03,
       "local": false
     },
     {
@@ -135,27 +145,17 @@
       "local": false
     },
     {
-      "source": "Rewari",
-      "pct": 0.01,
-      "local": false
-    },
-    {
       "source": "Bharatpur",
-      "pct": 0.0,
-      "local": false
-    },
-    {
-      "source": "Alwar",
       "pct": 0.0,
       "local": false
     }
   ],
   "summary": {
-    "local_pct": 38.29,
-    "nonlocal_pct": 61.74,
+    "local_pct": 47.83,
+    "nonlocal_pct": 52.17,
     "dominant_source": "Delhi Transport",
-    "dominant_pct": 19.28,
+    "dominant_pct": 24.65,
     "n_sources": 29,
-    "sum_pct": 100.03
+    "sum_pct": 100.0
   }
 }
