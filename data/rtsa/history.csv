@@ -157,11 +157,19 @@ date,source,pct,sd,total,partial,scraped_at_utc
 2026-12-01,Waste Burning (Municipal/plastic-rubber containing /e-waste),4.54,2.93,124,False,2026-12-02T12:32:39Z
 2026-12-01,Industrial,4.01,3.11,124,False,2026-12-02T12:32:39Z
 2026-12-01,Road Dust/Soil/Mineral,2.41,1.09,124,False,2026-12-02T12:32:39Z
-2026-12-02,Vehicles,24.78,14.22,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,Secondary Organic,22.95,1.74,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",20.04,7.51,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,Secondary Inorganic,15.68,1,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,Waste Burning (Municipal/plastic-rubber containing /e-waste),8.04,5.22,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,Mix Combustion,5,2,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,Road Dust/Soil/Mineral,1.96,1.21,153.4,True,2026-12-02T12:32:39Z
-2026-12-02,Industrial,1.55,0.86,153.4,True,2026-12-02T12:32:39Z
+2026-12-02,Vehicles,25.53,21.49,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,Secondary Organic,22.22,5.32,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,Secondary Inorganic,17.52,1.74,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",14.04,9.23,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,Waste Burning (Municipal/plastic-rubber containing /e-waste),10.72,8.16,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,Mix Combustion,5.93,2.21,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,Road Dust/Soil/Mineral,3.58,2.2,124.1,False,2026-12-03T16:41:41Z
+2026-12-02,Industrial,0.47,0.3,124.1,False,2026-12-03T16:41:41Z
+2026-12-03,Vehicles,22.71,6.62,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",20.73,6.72,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,Secondary Organic,17.11,2.82,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,Waste Burning (Municipal/plastic-rubber containing /e-waste),15.06,4.48,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,Secondary Inorganic,12.98,0.87,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,Mix Combustion,7.4,3.19,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,Industrial,2.01,0.59,137.1,True,2026-12-03T16:41:41Z
+2026-12-03,Road Dust/Soil/Mineral,2,0.74,137.1,True,2026-12-03T16:41:41Z
