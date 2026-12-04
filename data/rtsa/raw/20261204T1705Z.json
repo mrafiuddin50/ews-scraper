@@ -1,0 +1,397 @@
+{
+  "scraped_at_utc": "2026-12-04T17:05:31Z",
+  "source_url": "https://ews.tropmet.res.in/index.php",
+  "days": [
+    {
+      "date": "2026-11-29",
+      "label": "Sun, 29 Nov 2026",
+      "total": 173.3,
+      "partial": false,
+      "sources": [
+        {
+          "source": "Vehicles",
+          "pct": 27.82,
+          "sd": 18.99
+        },
+        {
+          "source": "Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",
+          "pct": 18.9,
+          "sd": 15.77
+        },
+        {
+          "source": "Secondary Organic",
+          "pct": 17.86,
+          "sd": 7.11
+        },
+        {
+          "source": "Secondary Inorganic",
+          "pct": 14.79,
+          "sd": 3.86
+        },
+        {
+          "source": "Waste Burning (Municipal/plastic-rubber containing /e-waste)",
+          "pct": 12.16,
+          "sd": 15
+        },
+        {
+          "source": "Mix Combustion",
+          "pct": 5.38,
+          "sd": 2.26
+        },
+        {
+          "source": "Industrial",
+          "pct": 2.31,
+          "sd": 3.28
+        },
+        {
+          "source": "Road Dust/Soil/Mineral",
+          "pct": 0.79,
+          "sd": 0.53
+        }
+      ],
+      "secondary_inorganic": [
+        {
+          "component": "Sulphate",
+          "pct": 4.61,
+          "sd": 1.16
+        },
+        {
+          "component": "Nitrate",
+          "pct": 5.3,
+          "sd": 1.5
+        },
+        {
+          "component": "Ammonia",
+          "pct": 4.88,
+          "sd": 1.49
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Mon, 30 Nov 2026",
+      "total": 195.6,
+      "partial": false,
+      "sources": [
+        {
+          "source": "Vehicles",
+          "pct": 34.82,
+          "sd": 12.8
+        },
+        {
+          "source": "Secondary Organic",
+          "pct": 21.86,
+          "sd": 8.77
+        },
+        {
+          "source": "Secondary Inorganic",
+          "pct": 15.91,
+          "sd": 3.38
+        },
+        {
+          "source": "Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",
+          "pct": 10.77,
+          "sd": 7.72
+        },
+        {
+          "source": "Waste Burning (Municipal/plastic-rubber containing /e-waste)",
+          "pct": 9.14,
+          "sd": 8.52
+        },
+        {
+          "source": "Mix Combustion",
+          "pct": 3.5,
+          "sd": 1.42
+        },
+        {
+          "source": "Road Dust/Soil/Mineral",
+          "pct": 2.09,
+          "sd": 1.64
+        },
+        {
+          "source": "Industrial",
+          "pct": 1.92,
+          "sd": 1.73
+        }
+      ],
+      "secondary_inorganic": [
+        {
+          "component": "Sulphate",
+          "pct": 4.38,
+          "sd": 0.74
+        },
+        {
+          "component": "Nitrate",
+          "pct": 6.09,
+          "sd": 1.27
+        },
+        {
+          "component": "Ammonia",
+          "pct": 5.44,
+          "sd": 1.58
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Tue, 1 Dec 2026",
+      "total": 124,
+      "partial": false,
+      "sources": [
+        {
+          "source": "Secondary Organic",
+          "pct": 32.75,
+          "sd": 6.09
+        },
+        {
+          "source": "Secondary Inorganic",
+          "pct": 20.39,
+          "sd": 2.73
+        },
+        {
+          "source": "Vehicles",
+          "pct": 17.4,
+          "sd": 9.89
+        },
+        {
+          "source": "Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",
+          "pct": 12.82,
+          "sd": 7.12
+        },
+        {
+          "source": "Mix Combustion",
+          "pct": 5.69,
+          "sd": 2.13
+        },
+        {
+          "source": "Waste Burning (Municipal/plastic-rubber containing /e-waste)",
+          "pct": 4.54,
+          "sd": 2.93
+        },
+        {
+          "source": "Industrial",
+          "pct": 4.01,
+          "sd": 3.11
+        },
+        {
+          "source": "Road Dust/Soil/Mineral",
+          "pct": 2.41,
+          "sd": 1.09
+        }
+      ],
+      "secondary_inorganic": [
+        {
+          "component": "Sulphate",
+          "pct": 5.83,
+          "sd": 0.33
+        },
+        {
+          "component": "Nitrate",
+          "pct": 8.31,
+          "sd": 1.61
+        },
+        {
+          "component": "Ammonia",
+          "pct": 6.25,
+          "sd": 0.95
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Wed, 2 Dec 2026",
+      "total": 124.1,
+      "partial": false,
+      "sources": [
+        {
+          "source": "Vehicles",
+          "pct": 25.53,
+          "sd": 21.49
+        },
+        {
+          "source": "Secondary Organic",
+          "pct": 22.22,
+          "sd": 5.32
+        },
+        {
+          "source": "Secondary Inorganic",
+          "pct": 17.52,
+          "sd": 1.74
+        },
+        {
+          "source": "Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",
+          "pct": 14.04,
+          "sd": 9.23
+        },
+        {
+          "source": "Waste Burning (Municipal/plastic-rubber containing /e-waste)",
+          "pct": 10.72,
+          "sd": 8.16
+        },
+        {
+          "source": "Mix Combustion",
+          "pct": 5.93,
+          "sd": 2.21
+        },
+        {
+          "source": "Road Dust/Soil/Mineral",
+          "pct": 3.58,
+          "sd": 2.2
+        },
+        {
+          "source": "Industrial",
+          "pct": 0.47,
+          "sd": 0.3
+        }
+      ],
+      "secondary_inorganic": [
+        {
+          "component": "Sulphate",
+          "pct": 5.25,
+          "sd": 0.43
+        },
+        {
+          "component": "Nitrate",
+          "pct": 6.96,
+          "sd": 1.09
+        },
+        {
+          "component": "Ammonia",
+          "pct": 5.31,
+          "sd": 0.53
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Thu, 3 Dec 2026",
+      "total": 109.8,
+      "partial": false,
+      "sources": [
+        {
+          "source": "Vehicles",
+          "pct": 25.4,
+          "sd": 13.93
+        },
+        {
+          "source": "Secondary Organic",
+          "pct": 23.51,
+          "sd": 3.39
+        },
+        {
+          "source": "Secondary Inorganic",
+          "pct": 15.56,
+          "sd": 1.43
+        },
+        {
+          "source": "Mix Combustion",
+          "pct": 10.98,
+          "sd": 3.3
+        },
+        {
+          "source": "Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",
+          "pct": 9.8,
+          "sd": 5.56
+        },
+        {
+          "source": "Waste Burning (Municipal/plastic-rubber containing /e-waste)",
+          "pct": 9.45,
+          "sd": 7.58
+        },
+        {
+          "source": "Road Dust/Soil/Mineral",
+          "pct": 3.97,
+          "sd": 1.94
+        },
+        {
+          "source": "Industrial",
+          "pct": 1.32,
+          "sd": 1.77
+        }
+      ],
+      "secondary_inorganic": [
+        {
+          "component": "Sulphate",
+          "pct": 4.76,
+          "sd": 0.28
+        },
+        {
+          "component": "Nitrate",
+          "pct": 6.11,
+          "sd": 0.82
+        },
+        {
+          "component": "Ammonia",
+          "pct": 4.68,
+          "sd": 0.48
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Fri, 4 Dec 2026",
+      "total": 143.8,
+      "partial": true,
+      "sources": [
+        {
+          "source": "Vehicles",
+          "pct": 22.93,
+          "sd": 9.69
+        },
+        {
+          "source": "Secondary Organic",
+          "pct": 20.41,
+          "sd": 2.48
+        },
+        {
+          "source": "Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",
+          "pct": 14.72,
+          "sd": 3.68
+        },
+        {
+          "source": "Mix Combustion",
+          "pct": 14.59,
+          "sd": 2.57
+        },
+        {
+          "source": "Secondary Inorganic",
+          "pct": 13.7,
+          "sd": 1.15
+        },
+        {
+          "source": "Waste Burning (Municipal/plastic-rubber containing /e-waste)",
+          "pct": 11.65,
+          "sd": 1.94
+        },
+        {
+          "source": "Road Dust/Soil/Mineral",
+          "pct": 1.07,
+          "sd": 1.03
+        },
+        {
+          "source": "Industrial",
+          "pct": 0.92,
+          "sd": 1.08
+        }
+      ],
+      "secondary_inorganic": [
+        {
+          "component": "Sulphate",
+          "pct": 4.11,
+          "sd": 0.49
+        },
+        {
+          "component": "Nitrate",
+          "pct": 5.36,
+          "sd": 0.57
+        },
+        {
+          "component": "Ammonia",
+          "pct": 4.22,
+          "sd": 0.62
+        }
+      ]
+    }
+  ],
+  "partial_note": "* Only from 1 AM to 9 AM"
+}
