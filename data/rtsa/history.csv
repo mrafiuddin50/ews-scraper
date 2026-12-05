@@ -173,11 +173,19 @@ date,source,pct,sd,total,partial,scraped_at_utc
 2026-12-03,Waste Burning (Municipal/plastic-rubber containing /e-waste),9.45,7.58,109.8,False,2026-12-04T17:05:31Z
 2026-12-03,Road Dust/Soil/Mineral,3.97,1.94,109.8,False,2026-12-04T17:05:31Z
 2026-12-03,Industrial,1.32,1.77,109.8,False,2026-12-04T17:05:31Z
-2026-12-04,Vehicles,22.93,9.69,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,Secondary Organic,20.41,2.48,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",14.72,3.68,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,Mix Combustion,14.59,2.57,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,Secondary Inorganic,13.7,1.15,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,Waste Burning (Municipal/plastic-rubber containing /e-waste),11.65,1.94,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,Road Dust/Soil/Mineral,1.07,1.03,143.8,True,2026-12-04T17:05:31Z
-2026-12-04,Industrial,0.92,1.08,143.8,True,2026-12-04T17:05:31Z
+2026-12-04,Secondary Inorganic,19.76,2.82,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,Secondary Organic,17.89,4.38,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,Vehicles,16.66,9.03,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,Mix Combustion,14.32,8.03,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",11.81,6.42,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,Waste Burning (Municipal/plastic-rubber containing /e-waste),11.7,7.26,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,Industrial,5.38,2.54,102.1,False,2026-12-05T17:16:36Z
+2026-12-04,Road Dust/Soil/Mineral,2.48,2.12,102.1,False,2026-12-05T17:16:36Z
+2026-12-05,Vehicles,24.26,11.65,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,Secondary Inorganic,18.81,1.45,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",16.4,4.47,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,Mix Combustion,13.64,5.03,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,Secondary Organic,12.53,5.24,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,Waste Burning (Municipal/plastic-rubber containing /e-waste),9.97,3.38,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,Road Dust/Soil/Mineral,2.21,0.73,160.1,True,2026-12-05T17:16:36Z
+2026-12-05,Industrial,2.18,1,160.1,True,2026-12-05T17:16:36Z
