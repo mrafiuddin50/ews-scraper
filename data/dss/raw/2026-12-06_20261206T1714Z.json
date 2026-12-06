@@ -1,0 +1,161 @@
+{
+  "scraped_at_utc": "2026-12-06T17:14:23Z",
+  "source_url": "https://ews.tropmet.res.in/index.php",
+  "sa_date": "2026-12-06",
+  "date_label": "Sun, 6 Dec",
+  "sources": [
+    {
+      "source": "Delhi Transport",
+      "pct": 16.81,
+      "local": true
+    },
+    {
+      "source": "Others",
+      "pct": 12.92,
+      "local": false
+    },
+    {
+      "source": "Jhajjar",
+      "pct": 10.79,
+      "local": false
+    },
+    {
+      "source": "Delhi & peripheral Industries",
+      "pct": 7.95,
+      "local": true
+    },
+    {
+      "source": "Gautam Buddha Nagar",
+      "pct": 6.3,
+      "local": false
+    },
+    {
+      "source": "Gurgaon",
+      "pct": 5.12,
+      "local": false
+    },
+    {
+      "source": "Ghaziabad",
+      "pct": 5.08,
+      "local": false
+    },
+    {
+      "source": "Faridabad",
+      "pct": 4.76,
+      "local": false
+    },
+    {
+      "source": "Sonipat",
+      "pct": 4.3,
+      "local": false
+    },
+    {
+      "source": "Delhi Residential",
+      "pct": 4.15,
+      "local": true
+    },
+    {
+      "source": "Rohtak",
+      "pct": 2.61,
+      "local": false
+    },
+    {
+      "source": "Delhi Construction",
+      "pct": 2.18,
+      "local": true
+    },
+    {
+      "source": "Bulandshahr",
+      "pct": 2.14,
+      "local": false
+    },
+    {
+      "source": "Bagpat",
+      "pct": 1.77,
+      "local": false
+    },
+    {
+      "source": "Bharatpur",
+      "pct": 1.7,
+      "local": false
+    },
+    {
+      "source": "Delhi Waste burning",
+      "pct": 1.47,
+      "local": true
+    },
+    {
+      "source": "Jind",
+      "pct": 1.2,
+      "local": false
+    },
+    {
+      "source": "Delhi Road Dust",
+      "pct": 1.16,
+      "local": true
+    },
+    {
+      "source": "Delhi Other Sectors",
+      "pct": 1.11,
+      "local": true
+    },
+    {
+      "source": "Delhi Energy",
+      "pct": 1.1,
+      "local": true
+    },
+    {
+      "source": "Alwar",
+      "pct": 1.08,
+      "local": false
+    },
+    {
+      "source": "Panipat",
+      "pct": 0.86,
+      "local": false
+    },
+    {
+      "source": "Bhiwani",
+      "pct": 0.7,
+      "local": false
+    },
+    {
+      "source": "Rewari",
+      "pct": 0.66,
+      "local": false
+    },
+    {
+      "source": "Stubble Burning",
+      "pct": 0.58,
+      "local": false
+    },
+    {
+      "source": "Karnal",
+      "pct": 0.54,
+      "local": false
+    },
+    {
+      "source": "Muzaffarnagar",
+      "pct": 0.43,
+      "local": false
+    },
+    {
+      "source": "Meerut",
+      "pct": 0.37,
+      "local": false
+    },
+    {
+      "source": "Mahendergarh",
+      "pct": 0.16,
+      "local": false
+    }
+  ],
+  "summary": {
+    "local_pct": 35.93,
+    "nonlocal_pct": 64.07,
+    "dominant_source": "Delhi Transport",
+    "dominant_pct": 16.81,
+    "n_sources": 29,
+    "sum_pct": 100.0
+  }
+}
