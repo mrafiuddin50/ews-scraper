@@ -47,3 +47,4 @@ run_utc,run_ist,status,dss_date,dss_changed,rtsa_dates,rtsa_changed,dsspage_run_
 2026-12-13T00:13:39Z,2026-12-13 05:43,error,,,,,,,,,homepage: ScrapeError: DSS array (`var items`) not found or malformed | dss page: ScrapeError: chart data object `const data` not found
 2026-12-13T05:39:41Z,2026-12-13 11:09,error,,,,,,,,,homepage: ScrapeError: DSS array (`var items`) not found or malformed | dss page: ScrapeError: chart data object `const data` not found
 2026-12-13T23:52:53Z,2026-12-14 05:22,error,,,,,,,,,homepage: ScrapeError: DSS array (`var items`) not found or malformed | dss page: ScrapeError: chart data object `const data` not found
+2026-12-14T05:08:46Z,2026-12-14 10:38,error,,,,,,,,,homepage: ScrapeError: DSS array (`var items`) not found or malformed | dss page: ScrapeError: chart data object `const data` not found
