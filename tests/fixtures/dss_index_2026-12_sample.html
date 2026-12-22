@@ -1,0 +1,18 @@
+<!-- Excerpt of https://ews.tropmet.res.in/dss/index.php captured 2026-12-22 after the site's
+     redesign (ECharts). SRC trimmed to five of its 29 sources and the stubble series to its
+     first three points; values unchanged. -->
+<html><body>
+<script>
+	/* ======================= data from PHP ======================= */
+	var BB_DATES = ["2026-10-03 12:00:00","2026-10-04 12:00:00","2026-10-06 12:00:00"];
+	var BB_VALS  = [0.00158,0.02979,0.32413];
+	var SRC_DATES = ["2026-12-22","2026-12-23","2026-12-24","2026-12-25"];
+	var SRC = [{"name":"Delhi Energy","color":"#5833FF","group":"Delhi sectors","data":[1.2543333333333333,1.1439166666666667,1.1775833333333334,1.0839166666666664]},{"name":"Delhi Transport","color":"#e9b221","group":"Delhi sectors","data":[17.067333333333337,16.213291666666663,12.617041666666667,12.41816666666667]},{"name":"Delhi & peripheral Industries","color":"#e05a74","group":"Delhi sectors","data":[6.596708333333335,7.844333333333332,5.945166666666666,5.179041666666667]},{"name":"Stubble Burning","color":"#a31430","group":"Other","data":[0.10595833333333333,0.12212499999999997,0.2759166666666667,0.7469166666666666]},{"name":"Others","color":"#bddfe4","group":"Other","data":[25.081916666666668,22.85525,29.06108333333333,39.71754166666667]}];
+
+	var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+	(function () {
+		var L = makeLabels(SRC_DATES), hidden = {}, hoverIdx = 0, charts = [];
+		var GROUP = {}; SRC.forEach(function (s, i) { s.i = i; GROUP[s.name] = s.group; });
+	})();
+</script>
+</body></html>

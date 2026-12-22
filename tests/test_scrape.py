@@ -197,5 +197,74 @@ class DssPageTests(unittest.TestCase):
             scrape.parse_dss_page(broken)
 
 
+FIXTURE_2026_12 = ROOT / "tests" / "fixtures" / "index_2026-12_sample.html"
+DSS_FIXTURE_2026_12 = ROOT / "tests" / "fixtures" / "dss_index_2026-12_sample.html"
+
+
+class RedesignedSiteTests(unittest.TestCase):
+    """Layout introduced by the site's December 2026 redesign (ECharts)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.html = FIXTURE_2026_12.read_text(encoding="utf-8")
+
+    def test_dss(self):
+        dss = scrape.parse_dss(self.html, date(2026, 12, 22))
+        self.assertEqual(dss["sa_date"], "2026-12-22")
+        self.assertEqual(len(dss["sources"]), 29)
+        self.assertEqual(dss["sources"][0], {"source": "Others", "pct": 25.08, "local": False})
+        self.assertEqual(dss["sources"][4]["source"], "Delhi & peripheral Industries")
+        s = dss["summary"]
+        self.assertEqual(s["dominant_source"], "Others")
+        self.assertAlmostEqual(s["sum_pct"], 100.0, delta=0.1)
+        self.assertAlmostEqual(s["local_pct"], 35.31, places=2)
+
+    def test_rtsa(self):
+        rt = scrape.parse_rtsa(self.html)
+        self.assertEqual([d["date"] for d in rt["days"]], ["2026-12-16", "2026-12-21"])
+        self.assertEqual([d["partial"] for d in rt["days"]], [False, True])
+        self.assertEqual(rt["partial_note"], "* Only from 1 AM to 9 AM")
+        d1 = rt["days"][1]
+        self.assertEqual(d1["total"], 229.7)
+        self.assertEqual(d1["sources"][0], {"source": "Vehicles", "pct": 22.37, "sd": 4.75})
+        self.assertEqual([c["component"] for c in d1["secondary_inorganic"]],
+                         ["Sulphate", "Nitrate", "Ammonia", "Chloride"])
+        self.assertIsNone(rt["days"][0]["secondary_inorganic"][3]["pct"])
+
+    def test_dss_page(self):
+        page = scrape.parse_dss_page(DSS_FIXTURE_2026_12.read_text(encoding="utf-8"))
+        fc = page["forecast"]
+        self.assertEqual(fc["run_date"], "2026-12-22")
+        self.assertEqual(fc["dates"], ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"])
+        self.assertEqual([s["local"] for s in fc["sources"]], [True, True, True, False, False])
+        self.assertEqual(fc["sources"][1]["values"][0], 17.067333333333337)
+        self.assertEqual(page["stubble"][0], {"date": "2026-10-03", "stubble_pct": 0.00158})
+        self.assertEqual([r["date"] for r in page["stubble"]],
+                         ["2026-10-03", "2026-10-04", "2026-10-06"])
+
+    def test_dss_page_matches_homepage_day_one(self):
+        page = scrape.parse_dss_page(DSS_FIXTURE_2026_12.read_text(encoding="utf-8"))
+        home = {s["source"]: s["pct"] for s in scrape.parse_dss(self.html, date(2026, 12, 22))["sources"]}
+        for s in page["forecast"]["sources"]:
+            self.assertAlmostEqual(round(s["values"][0], 2), home[s["source"]], places=2)
+
+    def test_dss_page_length_mismatch_fails(self):
+        broken = DSS_FIXTURE_2026_12.read_text(encoding="utf-8").replace(
+            '"data":[1.2543333333333333,1.1439166666666667,1.1775833333333334,1.0839166666666664]',
+            '"data":[1.2543333333333333]')
+        with self.assertRaises(scrape.ScrapeError):
+            scrape.parse_dss_page(broken)
+
+    def test_main_end_to_end(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            rc = scrape.main(["--html", str(FIXTURE_2026_12), "--dss-html", str(DSS_FIXTURE_2026_12),
+                              "--root", tmp])
+            self.assertEqual(rc, 0)
+            with (Path(tmp) / "logs" / "run_log.csv").open() as f:
+                last = list(csv.DictReader(f))[-1]
+            self.assertEqual(last["status"], "ok")
+            self.assertEqual(last["dsspage_run_date"], "2026-12-22")
+
+
 if __name__ == "__main__":
     unittest.main()

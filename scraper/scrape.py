@@ -6,18 +6,25 @@ https://ews.tropmet.res.in/index.php
 
 Two datasets are embedded in the homepage HTML as JavaScript arrays:
 
-  * DSS - DELHI-NCR  (`var items = [...]`)  - one day, 29 sources, % share,
-    local/non-local flag. The date is the card timestamp, e.g. "Wed, 11 Nov".
-  * RTSA - Delhi     (`var rtData = [...]`) - rolling ~6 days, % share and
-    +/- SD per source, a daily total, and a sulphate/nitrate/ammonia split of
-    the "Secondary Inorganic" share. A date tab ending in "*" is a partial day.
+  * DSS - DELHI-NCR  (`window.EWS_PIE_ITEMS = [...]`) - one day, 29 sources,
+    % share, local/non-local flag. The date is the card timestamp, e.g. "Wed, 11 Nov".
+  * RTSA - Delhi     (`window.EWS_RT_DATES = [...]`) - rolling ~6 days, % share
+    and +/- SD per source, a daily total, and a sulphate/nitrate/ammonia(/chloride)
+    split of the "Secondary Inorganic" share. A date tab ending in "*" is a partial day.
+
+Before the site's December 2026 redesign these were `var items` and
+`var rtData`; both spellings are still accepted.
 
 It also reads the DSS page itself, https://ews.tropmet.res.in/dss/index.php,
-which holds two Chart.js datasets the homepage does not show in full:
+which holds two datasets the homepage does not show in full:
 
   * Daily-mean local and non-local fractional contribution to PM2.5 in Delhi
-    for the model run's four days (`const data = {...}`), 29 sources.
-  * Season-to-date daily-mean stubble-burning contribution (`const data2 = {...}`).
+    for the model run's four days (`var SRC_DATES` + `var SRC`), 29 sources.
+  * Season-to-date daily-mean stubble-burning contribution
+    (`var BB_DATES` + `var BB_VALS`).
+
+Before the redesign these were Chart.js objects (`const data` and
+`const data2`); that layout is still parsed as a fallback.
 
 That page stalls for about two minutes before sending its data, so it is
 fetched with a long read timeout. The homepage and the DSS page are handled
@@ -100,9 +107,12 @@ def fetch(url: str = URL, retries: int = 3, timeout=60) -> str:
 _decoder = json.JSONDecoder()
 
 
-def _js_arrays(html: str, var: str):
-    """Yield every JSON array assigned as `var <var> = [...]` in the page."""
-    for m in re.finditer(rf"\bvar\s+{re.escape(var)}\s*=\s*(?=\[)", html):
+def _js_arrays(html: str, *names: str):
+    """Yield every JSON array assigned as `var|let|const <name> = [...]` or
+    `window.<name> = [...]` in the page, for any of the given names."""
+    alts = "|".join(re.escape(n) for n in names)
+    pattern = rf"(?:\b(?:var|let|const)\s+|\bwindow\.)(?:{alts})\s*=\s*(?=\[)"
+    for m in re.finditer(pattern, html):
         try:
             value, _ = _decoder.raw_decode(html, m.end())
         except json.JSONDecodeError:
@@ -138,12 +148,12 @@ def infer_date(label: str, today: date) -> date:
 
 def parse_dss(html: str, today: date) -> dict:
     items = None
-    for arr in _js_arrays(html, "items"):
+    for arr in _js_arrays(html, "EWS_PIE_ITEMS", "items"):
         if arr and all(isinstance(i, dict) and {"name", "y", "local"} <= i.keys() for i in arr):
             items = arr
             break
     if items is None:
-        raise ScrapeError("DSS array (`var items`) not found or malformed")
+        raise ScrapeError("DSS array (`window.EWS_PIE_ITEMS` / `var items`) not found or malformed")
 
     # Anchor on the card's HTML element; the class name also appears in CSS
     # earlier in the page, and other cards have their own .ews-ts timestamps.
@@ -180,12 +190,12 @@ def parse_dss(html: str, today: date) -> dict:
 
 def parse_rtsa(html: str) -> dict:
     data = None
-    for arr in _js_arrays(html, "rtData"):
+    for arr in _js_arrays(html, "EWS_RT_DATES", "rtData"):
         if arr and all(isinstance(d, dict) and {"key", "items"} <= d.keys() for d in arr):
             data = arr
             break
     if data is None:
-        raise ScrapeError("RTSA array (`var rtData`) not found or malformed")
+        raise ScrapeError("RTSA array (`window.EWS_RT_DATES` / `var rtData`) not found or malformed")
 
     # Date tabs: <button ... class="ews-rt-date ..." data-i="5" ...><small>Thu</small>19 Nov*</button>
     partial_idx = set()
@@ -305,7 +315,64 @@ def _chart_series(obj: str, name: str) -> tuple[list[str], list[tuple[str, list[
     return labels, series
 
 
+def _first_array(html: str, name: str):
+    for arr in _js_arrays(html, name):
+        return arr
+    return None
+
+
+def _numbers(values, what: str) -> list[float]:
+    out = []
+    for v in values:
+        if isinstance(v, bool) or not isinstance(v, (int, float)):
+            raise ScrapeError(f"{what}: non-numeric value {v!r}")
+        out.append(float(v))
+    return out
+
+
+def _parse_dss_page_echarts(html: str) -> dict | None:
+    """Layout since the December 2026 redesign (ECharts, plain JSON arrays)."""
+    src_dates = _first_array(html, "SRC_DATES")
+    src = _first_array(html, "SRC")
+    if src_dates is None and src is None:
+        return None
+    if not src_dates or not src:
+        raise ScrapeError("DSS page: `SRC_DATES` or `SRC` missing or empty")
+    dates = [date.fromisoformat(str(d)[:10]).isoformat() for d in src_dates]
+    sources = []
+    for s in src:
+        if not isinstance(s, dict) or "name" not in s or "data" not in s:
+            raise ScrapeError(f"DSS page: malformed `SRC` entry {s!r:.80}")
+        vals = _numbers(s["data"], f"`SRC`/{s['name']}")
+        if len(vals) != len(dates):
+            raise ScrapeError(f"`SRC`/{s['name']}: {len(vals)} values for {len(dates)} dates")
+        group = s.get("group")
+        local = group == "Delhi sectors" if group else s["name"].startswith("Delhi")
+        sources.append({"source": s["name"], "local": local, "values": vals})
+    sums = [round(sum(s["values"][i] for s in sources), 2) for i in range(len(dates))]
+
+    bb_dates = _first_array(html, "BB_DATES")
+    bb_vals = _first_array(html, "BB_VALS")
+    if bb_dates is None or bb_vals is None:
+        raise ScrapeError("DSS page: stubble series (`BB_DATES` / `BB_VALS`) not found")
+    n = min(len(bb_dates), len(bb_vals))  # the site plots the shorter length too
+    bb = _numbers(bb_vals[:n], "`BB_VALS`")
+    stubble = [
+        {"date": date.fromisoformat(str(d)[:10]).isoformat(), "stubble_pct": v}
+        for d, v in zip(bb_dates[:n], bb)
+    ]
+    return {
+        "forecast": {"run_date": dates[0], "dates": dates, "sources": sources,
+                     "sum_pct_by_day": sums},
+        "stubble": stubble,
+    }
+
+
 def parse_dss_page(html: str) -> dict:
+    page = _parse_dss_page_echarts(html)
+    if page is not None:
+        return page
+    # Pre-December-2026 layout: Chart.js object literals.
     labels, series = _chart_series(_chart_object(html, "data"), "data")
     dates = [date.fromisoformat(l[:10]).isoformat() for l in labels]
     sources = [
