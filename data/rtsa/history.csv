@@ -239,11 +239,30 @@ date,source,pct,sd,total,partial,scraped_at_utc
 2026-12-20,Mix Combustion,12.47,18.86,156.9,False,2026-12-22T09:59:04Z
 2026-12-20,Industrial,1.01,0.65,156.9,False,2026-12-22T09:59:04Z
 2026-12-20,Mineral dust/ash,0.68,0.78,156.9,False,2026-12-22T09:59:04Z
-2026-12-21,Vehicles,22.37,4.75,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,Secondary Inorganic,20.33,4.08,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,Waste Burning (Municipal/plastic-rubber containing /e-waste),15.09,3.41,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,Mix Combustion,15.05,15.08,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",12.84,4.52,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,Secondary Organic,10.14,5.68,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,Industrial,3.72,3.09,229.7,True,2026-12-22T09:59:04Z
-2026-12-21,Mineral dust/ash,0.46,0.34,229.7,True,2026-12-22T09:59:04Z
+2026-12-21,Secondary Inorganic,26.03,6.99,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Vehicles,25.24,20.49,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Secondary Organic,21.76,6.79,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",13.71,9.66,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Mix Combustion,6.06,5.45,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Waste Burning (Municipal/plastic-rubber containing /e-waste),4.41,7.44,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Industrial,1.48,1.56,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Mineral dust/ash,1.08,1.05,189.5,False,2026-12-23T15:50:41Z
+2026-12-21,Coal Combustion,0.22,0.16,189.5,False,2026-12-23T15:50:41Z
+2026-12-22,Secondary Inorganic,29.88,7.44,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Secondary Organic,29.29,8.3,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",16.29,12.98,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Vehicles,14.55,9.26,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Mix Combustion,4.39,4.74,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Coal Combustion,1.85,1.06,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Industrial,1.42,1.88,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Mineral dust/ash,1.23,1.03,161.7,False,2026-12-23T15:50:41Z
+2026-12-22,Waste Burning (Municipal/plastic-rubber containing /e-waste),1.11,0.9,161.7,False,2026-12-23T15:50:41Z
+2026-12-23,Secondary Inorganic,24.16,1.54,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Vehicles,22,9.77,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Secondary Organic,20.08,6.07,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,"Biomass burning (Stubble burning, Domestic solid biofuel/dunk-cake/wood)",19.96,6.5,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Mix Combustion,6.01,2.36,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Waste Burning (Municipal/plastic-rubber containing /e-waste),3.81,2.04,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Industrial,2.03,1.19,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Mineral dust/ash,1.35,1.28,206.2,True,2026-12-23T15:50:41Z
+2026-12-23,Coal Combustion,0.61,0.12,206.2,True,2026-12-23T15:50:41Z
